@@ -1,3 +1,5 @@
+Read the [Read Me](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config#readme) file.
+
 # Screenshots
 ## Home
 ![Raspberry Pi Config Home](https://industry4.github.io/MultiPlug.Ext.RasPi.Config/images/screenshots/raspi-config-home.jpg)
