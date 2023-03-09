@@ -14,3 +14,6 @@ It is not recommended to use local static IP Addresses. If you wish to keep a kn
 
 ## User Interface
 ![image](https://user-images.githubusercontent.com/14904422/223998272-9f2c8ae3-bf4f-4748-bd9d-db50d4f6b540.png)
+
+## Also See
+* [How to Set a DCHP IP Address](How-to-Set-a-DCHP-IP-Address)
