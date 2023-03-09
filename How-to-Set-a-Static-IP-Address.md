@@ -2,7 +2,7 @@ It is not recommended to use local static IP Addresses. If you wish to keep a kn
 
 **Warning: Setting a incorrect IP Address may loose your connection with the device**
 
-* Navigate to /extensions/multiplug.ext.raspi.config/network/
+* Navigate to **/extensions/multiplug.ext.raspi.config/network/**
 * Enter the static IP Address using the CIDR notation  [(What is CIDR?)](https://medium.com/@travisdotmedia/what-is-the-slash-notation-at-the-end-of-ip-addresses-8-16-24-d5c50ac57c5)
 * Enter the Router IP Address
 * Enter Domain Name Servers (8.8.8.8 is Google)
