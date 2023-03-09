@@ -7,6 +7,7 @@ It is not recommended to use local static IP Addresses. If you wish to keep a kn
 * Enter the Router IP Address
 * Enter Domain Name Servers (8.8.8.8 is Google)
 * Save
+* Navigate to the new IP Address using your web browser
 
 ### I have lost connections to the device!
 * If you device supports more than one NIC, for example WiFi, connect to the device using WiFi to continue setup.
