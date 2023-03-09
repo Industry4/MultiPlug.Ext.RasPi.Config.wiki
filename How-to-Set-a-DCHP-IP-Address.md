@@ -11,3 +11,6 @@
 
 ## User Interface
 ![image](https://user-images.githubusercontent.com/14904422/224005616-d707d037-cd93-4a63-a32c-2b211aede12a.png)
+
+## Also See
+* [How to Set a Static IP-Address](How-to-Set-a-Static-IP-Address)
