@@ -10,6 +10,7 @@ It is not recommended to use local static IP Addresses. If you wish to keep a kn
 
 ### I have lost connections to the device!
 * If you device supports more than one NIC, for example WiFi, connect to the device using WiFi to continue setup.
+* Reboot the device
 
 ## User Interface
 ![image](https://user-images.githubusercontent.com/14904422/223998272-9f2c8ae3-bf4f-4748-bd9d-db50d4f6b540.png)
