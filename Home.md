@@ -4,6 +4,8 @@ Read the [Read Me](https://github.com/Industry4/MultiPlug.Ext.RasPi.Config#readm
 ## Home
 ![Raspberry Pi Config Home](https://industry4.github.io/MultiPlug.Ext.RasPi.Config/images/screenshots/raspi-config-home.jpg)
 ## Network
+* [How to Set a Static IP Address](How-to-Set-a-Static-IP-Address)
+* [How to Set a DCHP IP Address](How-to-Set-a-DCHP-IP-Address)
 ![Raspberry Pi Config Network Top](https://industry4.github.io/MultiPlug.Ext.RasPi.Config/images/screenshots/raspi-config-network-1.jpg)
 ![Raspberry Pi Config Network Bottom](https://industry4.github.io/MultiPlug.Ext.RasPi.Config/images/screenshots/raspi-config-network-2.jpg)
 ## Interfacing
