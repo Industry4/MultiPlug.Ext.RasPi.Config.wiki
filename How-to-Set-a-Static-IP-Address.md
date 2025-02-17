@@ -14,7 +14,7 @@ It is not recommended to use local static IP Addresses. If you wish to keep a kn
 * Reboot the device
 
 ## User Interface
-![image](https://user-images.githubusercontent.com/14904422/223998272-9f2c8ae3-bf4f-4748-bd9d-db50d4f6b540.png)
+![image](https://github.com/user-attachments/assets/9a6951bf-7013-43e2-abf0-339937a1e7dd)
 
 ## Also See
 * [How to Set a DCHP IP Address](How-to-Set-a-DCHP-IP-Address)
